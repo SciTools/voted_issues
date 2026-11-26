@@ -50,12 +50,6 @@
     ],
     [
       1,
-      "<a href='https://github.com/SciTools/iris/issues/7028'>#7028</a>",
-      "<a href='https://github.com/bjlittle'>@bjlittle</a>",
-      "Iris meshes are not pickle safe"
-    ],
-    [
-      1,
       "<a href='https://github.com/SciTools/iris/issues/6915'>#6915</a>",
       "<a href='https://github.com/HGWright'>@HGWright</a>",
       "Utility function to equalise coord bounds"
