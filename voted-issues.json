@@ -104,12 +104,6 @@
     ],
     [
       2,
-      "<a href='https://github.com/SciTools/iris/issues/6535'>#6535</a>",
-      "<a href='https://github.com/JoshuaWiggs'>@JoshuaWiggs</a>",
-      "Extend Iris save to target S3 URL"
-    ],
-    [
-      2,
       "<a href='https://github.com/SciTools/iris/issues/6510'>#6510</a>",
       "<a href='https://github.com/ukmo-ccbunney'>@ukmo-ccbunney</a>",
       "Add roadmap to documentation"
