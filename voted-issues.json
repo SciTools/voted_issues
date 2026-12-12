@@ -110,12 +110,6 @@
     ],
     [
       1,
-      "<a href='https://github.com/SciTools/iris/issues/6488'>#6488</a>",
-      "<a href='https://github.com/ESadek-MO'>@ESadek-MO</a>",
-      "Format repr_html for better readability"
-    ],
-    [
-      1,
       "<a href='https://github.com/SciTools/iris/issues/6486'>#6486</a>",
       "<a href='https://github.com/bjlittle'>@bjlittle</a>",
       "Incorrect dimension labelling for multi-cube NetCDF save"
@@ -329,12 +323,6 @@
       "<a href='https://github.com/SciTools/iris/issues/5162'>#5162</a>",
       "<a href='https://github.com/stephenworsley'>@stephenworsley</a>",
       "Create generic regridder from user provided weights."
-    ],
-    [
-      1,
-      "<a href='https://github.com/SciTools/iris/issues/5083'>#5083</a>",
-      "<a href='https://github.com/schlunma'>@schlunma</a>",
-      "Lazy SUM with 1D weights sometimes fails"
     ],
     [
       1,
